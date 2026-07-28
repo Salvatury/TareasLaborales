@@ -32,6 +32,9 @@ namespace _001
 
             // Ejercicio 7: Comprimir palabra
             //ComprimirPalabra.Ejecutar();
+
+            // Ejercicio 8: Filtro de palabras prohibidas
+            FiltroPalabrasProhibidas.Ejecutar();
         }
     }
 }
