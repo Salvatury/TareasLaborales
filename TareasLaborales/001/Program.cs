@@ -31,7 +31,7 @@ namespace _001
             // CifradoCesar.Ejecutar();
 
             // Ejercicio 7: Comprimir palabra
-            ComprimirPalabra.Ejecutar();
+            //ComprimirPalabra.Ejecutar();
         }
     }
 }
